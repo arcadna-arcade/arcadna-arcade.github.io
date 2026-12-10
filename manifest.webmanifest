@@ -1,0 +1,1 @@
+{"id": "/", "name": "Arcadna | أركادنا", "short_name": "Arcadna", "lang": "ar", "dir": "auto", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#0b0e1a", "theme_color": "#0b0e1a", "icons": [{"src": "/icon.svg", "sizes": "any 192x192 512x512", "type": "image/svg+xml", "purpose": "any"}]}
